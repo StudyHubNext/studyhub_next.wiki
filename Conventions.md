@@ -138,7 +138,7 @@ props | on | onClick
 - 타입을 정의할 때는 interface를 사용한다.
   - type을 사용해야 하는 경우는 예외로 한다. (예. union)
 
-# etc
+## 2.7 etc
 - 인라인 CSS는 가급적 피한다.
 - 아이콘은 png 말고 svg를 사용한다. ([heroicons](https://heroicons.com/))
   - svgr을 사용한다.
