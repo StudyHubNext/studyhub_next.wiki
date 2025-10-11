@@ -20,14 +20,15 @@ IDE: Visual Studio Code (권장)
 
 ## 2️⃣ 설치 단계 (Installation)
 
-`# 1. 프로젝트 클론
+```# 1. 프로젝트 클론
 git clone https://github.com/StudyHubNext/studyhub_next
 
 # 2. 프로젝트 폴더로 이동
 cd studyhub_next
 
 # 3. 패키지 설치
-npm install `
+npm install
+```
 
 ## 3️⃣ 환경 변수 설정 (Environment Variables)
 
