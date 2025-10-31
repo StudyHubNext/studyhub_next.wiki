@@ -22,7 +22,7 @@ git pull --rebase origin main
 
 ### 4️⃣ 원격에 반영 (push)
 ```
-git push origin feat/1-button-ui
+git push origin feature/1-button-ui
 ```
 
 
